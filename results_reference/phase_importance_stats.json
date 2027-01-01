@@ -1,0 +1,28 @@
+{
+  "fzra_hours_2024": 17,
+  "pl_hours_2024": 47,
+  "az_0": {
+    "fzra_pass_with_phase_pct": 0.0,
+    "fzra_pass_no_phase_pct": 11.76,
+    "fzra_red_with_phase_pct": 100.0,
+    "fzra_red_no_phase_pct": 35.29,
+    "pl_pass_with_phase_pct": 0.0,
+    "pl_pass_no_phase_pct": 17.02
+  },
+  "az_45": {
+    "fzra_pass_with_phase_pct": 0.0,
+    "fzra_pass_no_phase_pct": 11.76,
+    "fzra_red_with_phase_pct": 100.0,
+    "fzra_red_no_phase_pct": 35.29,
+    "pl_pass_with_phase_pct": 0.0,
+    "pl_pass_no_phase_pct": 17.02
+  },
+  "az_90": {
+    "fzra_pass_with_phase_pct": 0.0,
+    "fzra_pass_no_phase_pct": 0.0,
+    "fzra_red_with_phase_pct": 100.0,
+    "fzra_red_no_phase_pct": 52.94,
+    "pl_pass_with_phase_pct": 0.0,
+    "pl_pass_no_phase_pct": 6.38
+  }
+}

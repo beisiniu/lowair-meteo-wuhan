@@ -1,3 +1,4 @@
+import os
 # -*- coding: utf-8 -*-
 """Master experiment orchestrator: native platform evidence + parallel Monte Carlo window suite.
 
@@ -9,7 +10,6 @@ import sys, os, json, time, math, pickle, traceback
 from pathlib import Path
 from concurrent.futures import ProcessPoolExecutor, as_completed
 
-import os
 BASE = Path(os.environ.get('METSIM_ROOT', str(Path(__file__).resolve().parents[2])))
 for p in [BASE / 'met_deps', BASE / 'platform_src/src', BASE]:
     if str(p) not in sys.path:

@@ -1,9 +1,9 @@
+import os
 # -*- coding: utf-8 -*-
 import sys, pickle, json
 from pathlib import Path
 import pandas as pd
 
-import os
 BASE = Path(os.environ.get('METSIM_ROOT', str(Path(__file__).resolve().parents[2])))
 sys.dont_write_bytecode = True
 for p in [BASE / 'met_deps', BASE / 'platform_src/src', BASE]:

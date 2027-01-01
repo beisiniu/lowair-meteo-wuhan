@@ -1,0 +1,9 @@
+{
+  "n_options": 40840,
+  "n_receivers": 300,
+  "dist_m_p50": 85.0,
+  "dist_m_p90": 196.8,
+  "dist_m_max": 406.8,
+  "div_time_s_p50": 79.8,
+  "div_time_s_p90": 101.4
+}

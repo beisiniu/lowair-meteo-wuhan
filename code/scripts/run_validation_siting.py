@@ -1,3 +1,4 @@
+import os
 # -*- coding: utf-8 -*-
 """Cross-district siting solve on Donghu-Guanggu validation case: same weather regimes, same sampled training hours,
 lambda transferred from main-district validation selection (not re-tuned on validation geography)."""
@@ -8,7 +9,6 @@ from pathlib import Path
 import numpy as np
 from sklearn.cluster import KMeans
 
-import os
 BASE = Path(os.environ.get('METSIM_ROOT', str(Path(__file__).resolve().parents[2])))
 for p in [BASE / 'met_deps', BASE / 'platform_src/src', BASE]:
     sys.path.insert(0, str(p))
