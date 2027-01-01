@@ -71,7 +71,7 @@
     └── siting/                      # 选址阶段参考快照（lambda 验证表、完成标记 JSON、训练矩阵 npz）
 ```
 
-此外，随仓库配套提供（不在 git 目录内）的 **Release 数据压缩包** `release_assets/meteo_lowair_data_bundle_v2.zip`：
+此外，仓库的 **Release v2.0.0 页面**（https://github.com/beisiniu/lowair-meteo-wuhan/releases/tag/v2.0.0）提供完整数据压缩包 `meteo_lowair_full_data_v2.0.0.zip`（除本仓库数据外，额外含完整航线库缓存 pkl 与模型参数文件）：
 - 包含 `data/` 下全部数据与说明文件（因此 `data/geo/ODbL_LICENSE_NOTICE.md` 也在压缩包内紧邻两个 OSM 衍生 JSON）；
 - 额外包含 `route_libraries/route_lib_main.pkl`（约 10.54 MB）与 `route_libraries/route_lib_validation.pkl`（约 15.12 MB）两个航线几何缓存，供复核而不必重跑底座规划器；
 - 另附压缩包内的 `README.md` 与 `LICENSE`。
@@ -140,7 +140,8 @@ python code/geo_pipeline/03_build_dataset.py      # 离线清洗投影并输出 
 - 依赖未写死精确版本号，均给出宽下限约束。
 
 ### 5.2 底座 `lowair` 的依赖边界（重要）
-- **本仓库不提供课程实训底座 `lowair` 的源码**（原项目 `platform_src` 课程实训平台源码因课程实训约定不予公开再分发）。运行完整选址-航线规划、接收点匹配与动态离散事件仿真，需通过课程实训渠道获得 `lowair` 底座框架。
+- **底座 `lowair` 属于另一个独立的仿真平台项目，不在本仓库内重复打包**。该平台项目源码已单独公开在 GitHub 仓库：https://github.com/beisiniu/lowair-platform 。本仓库则是上述论文的数据与气象扩展项目，应用该平台作为选址选线与仿真底座。
+- 运行完整实验时，请先从上述平台仓库克隆源码，并把平台仓库根目录链接（或复制）为本仓库根目录下的 `platform_src/`（使 `platform_src/src/lowair` 可被找到，多进程脚本默认查找该相对位置），或直接将平台仓库的 `src/` 目录加入 `PYTHONPATH` 环境变量。
 - 将 `lowair` 所在目录（即执行 `import lowair` 可成功的父目录，例如底座的 `src/`）设置到环境变量：
   - Linux/macOS：`export PYTHONPATH=/path/to/lowair_src`（或 `export LOWAIR_SRC=/path/to/lowair_src`）
   - Windows PowerShell：`$env:PYTHONPATH = "D:\path\to\lowair_src"`（或 `$env:LOWAIR_SRC = "D:\path\to\lowair_src"`）
@@ -202,7 +203,7 @@ for fn in ["wuhan_main_case.json", "wuhan_validation_case.json"]:
 
 ### 5.4 需要底座 `lowair` 的完整实验步骤
 1. **获取航线库缓存**（二选一）：
-   - 从 GitHub Release 附件 `meteo_lowair_data_bundle_v2.zip` 中把 `route_libraries/route_lib_main.pkl` 与 `route_lib_validation.pkl` 解压到仓库根目录 `route_libraries/`（选址脚本会自动复制进 `met_data/routes/`），或直接放进 `met_data/routes/`；或
+   - 从 GitHub Release 附件 `meteo_lowair_full_data_v2.0.0.zip` 中把 `route_libraries/route_lib_main.pkl` 与 `route_lib_validation.pkl` 解压到仓库根目录 `route_libraries/`（选址脚本会自动复制进 `met_data/routes/`），或直接放进 `met_data/routes/`；或
    - 在已配置好 `lowair` 导入路径的前提下运行 `python code/scripts/precompute_wuhan_routes.py`（默认输出到本地 gitignored 的 `met_data/routes/`，输入地理 JSON 自动读取 `data/geo/`；可用 `METSIM_ROUTE_CACHE_DIR` 和 `METSIM_GEO_INPUT_DIR` 覆盖）。
 2. **运行选址阶段**：
    `python code/scripts/run_siting_stage.py`
@@ -241,14 +242,7 @@ for fn in ["wuhan_main_case.json", "wuhan_validation_case.json"]:
 
 ---
 
-## 7. 上传到 GitHub 与 Release 的建议方式
-
-本暂存目录已经清理了个人姓名、学号、本机绝对路径和代理/凭据配置，并且**不包含 `.git` 目录**。你可以：
-1. 把 `github_repo_staging/` **里面的所有内容**作为 GitHub 仓库根目录内容上传（上传前先把最终定稿结果 CSV 放入 `results_reference/` 并抽查 README）。
-2. 把 `release_assets/meteo_lowair_data_bundle_v2.zip` 作为 **GitHub Release 的附件（Asset）** 上传（航线库 pkl 放进 Release 而非普通 git 历史，仓库更轻便），然后在论文和 README 中填写你自己的仓库链接与 Release 链接。本仓库文档不写死任何账号 URL，也不含任何私人邮箱。
-
-
-## 定稿实验结果速览（与论文正文一致）
+## 实验结果速览（与论文正文一致）
 
 - **原生 10 m 风速判据失效实证**：2016—2025 年武汉网格 10 m 风速最大 11.56 m/s，对 12 m/s 阈值触发 0 次；同期 120 m 风最大 16.82 m/s，120 m ≥8 m/s 达 7,598 h。2024 年 100 个 CRN 窗口中原生静态快照（S1_win/S1_day）与 10 m 风门控（S_wind10）在门控本身上零动作。
 - **闭环运行 vs 逐时固定航线门控（2024 年 100 窗，M_robust 选址）**：S3 准时交付率 69.04% 对 S2 65.21%（配对差 +3.83 个百分点，95% 区间 [3.11, 4.55]），橙红在空占比由 0.91% 降至 0.22%，跨 5 种选址布局与东湖—光谷跨片区迁移方向均成立。
