@@ -1,0 +1,34 @@
+{
+  "main": {
+    "n_sites_in_pack": 50,
+    "n_receivers_in_pack": 300,
+    "pairs": 15000,
+    "empty_pairs": 650,
+    "nonempty_pairs": 14350,
+    "total_route_options": 40840,
+    "mean_options_per_pair": 2.7227,
+    "option_count_distribution": {
+      "0": 650,
+      "1": 922,
+      "2": 1974,
+      "3": 9846,
+      "4": 1608
+    }
+  },
+  "validation": {
+    "n_sites_in_pack": 50,
+    "n_receivers_in_pack": 451,
+    "pairs": 22550,
+    "empty_pairs": 1774,
+    "nonempty_pairs": 20776,
+    "total_route_options": 57020,
+    "mean_options_per_pair": 2.5286,
+    "option_count_distribution": {
+      "0": 1774,
+      "1": 623,
+      "2": 4495,
+      "3": 15225,
+      "4": 433
+    }
+  }
+}

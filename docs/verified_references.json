@@ -1,0 +1,966 @@
+[
+  {
+    "id": "oke1982uhi",
+    "gbt7714": "OKE T R. The energetic basis of the urban heat island[J]. Quarterly Journal of the Royal Meteorological Society, 1982, 108(455): 1-24. DOI:10.1002/qj.49710845502.",
+    "doi": "10.1002/qj.49710845502",
+    "url": null,
+    "cite_tags": [
+      "mechanism_wind"
+    ],
+    "suggested_section": [
+      "2 低空物流气象机理与城市下垫面影响",
+      "5 武汉实证设计与结果"
+    ],
+    "verification": {
+      "method": "crossref_api",
+      "http_status": 200,
+      "checked_on": "2027-01-01"
+    }
+  },
+  {
+    "id": "roth2000turb",
+    "gbt7714": "ROTH M. Review of atmospheric turbulence over cities[J]. Quarterly Journal of the Royal Meteorological Society, 2000, 126(564): 941-990. DOI:10.1002/qj.49712656409.",
+    "doi": "10.1002/qj.49712656409",
+    "url": null,
+    "cite_tags": [
+      "mechanism_wind"
+    ],
+    "suggested_section": [
+      "2 低空物流气象机理与城市下垫面影响",
+      "4 平台原生模型局限与气象扩展方法"
+    ],
+    "verification": {
+      "method": "crossref_api",
+      "http_status": 200,
+      "checked_on": "2027-01-01"
+    }
+  },
+  {
+    "id": "britter2003urban",
+    "gbt7714": "BRITTER R E, HANNA S R. Flow and dispersion in urban areas[J]. Annual Review of Fluid Mechanics, 2003, 35(1): 469-496. DOI:10.1146/annurev.fluid.35.101101.161147.",
+    "doi": "10.1146/annurev.fluid.35.101101.161147",
+    "url": null,
+    "cite_tags": [
+      "mechanism_wind",
+      "metar_era5_limits"
+    ],
+    "suggested_section": [
+      "2 低空物流气象机理与城市下垫面影响",
+      "4 平台原生模型局限与气象扩展方法"
+    ],
+    "verification": {
+      "method": "crossref_api",
+      "http_status": 200,
+      "checked_on": "2027-01-01"
+    }
+  },
+  {
+    "id": "blocken2015cfd",
+    "gbt7714": "BLOCKEN B. Computational Fluid Dynamics for urban physics: Importance, scales, possibilities, limitations and ten tips and tricks towards accurate and reliable simulations[J]. Building and Environment, 2015, 91: 219-245. DOI:10.1016/j.buildenv.2015.02.015.",
+    "doi": "10.1016/j.buildenv.2015.02.015",
+    "url": null,
+    "cite_tags": [
+      "mechanism_wind",
+      "metar_era5_limits"
+    ],
+    "suggested_section": [
+      "2 低空物流气象机理与城市下垫面影响",
+      "4 平台原生模型局限与气象扩展方法"
+    ],
+    "verification": {
+      "method": "crossref_api",
+      "http_status": 200,
+      "checked_on": "2027-01-01"
+    }
+  },
+  {
+    "id": "chen2011wrfurban",
+    "gbt7714": "CHEN F, KUSAKA H, BORNSTEIN R, et al. The integrated WRF/urban modelling system: development, evaluation, and applications to urban environmental problems[J]. International Journal of Climatology, 2011, 31(2): 273-288. DOI:10.1002/joc.2158.",
+    "doi": "10.1002/joc.2158",
+    "url": null,
+    "cite_tags": [
+      "mechanism_wind",
+      "metar_era5_limits"
+    ],
+    "suggested_section": [
+      "2 低空物流气象机理与城市下垫面影响",
+      "3 观测与预报适用性及局限",
+      "4 平台原生模型局限与气象扩展方法"
+    ],
+    "verification": {
+      "method": "crossref_api",
+      "http_status": 200,
+      "checked_on": "2027-01-01"
+    }
+  },
+  {
+    "id": "sha2021turbflux",
+    "gbt7714": "沙杰, 邹钧, 孙鉴泞. 城市和郊区复杂下垫面地气交换湍流通量的观测研究[J]. 中国科学: 地球科学, 2021, 51(11): 1964-1977. DOI:10.1360/sste-2020-0364.",
+    "doi": "10.1360/sste-2020-0364",
+    "url": null,
+    "cite_tags": [
+      "mechanism_wind"
+    ],
+    "suggested_section": [
+      "2 低空物流气象机理与城市下垫面影响",
+      "3 观测与预报适用性及局限"
+    ],
+    "verification": {
+      "method": "crossref_api",
+      "http_status": 200,
+      "checked_on": "2027-01-01"
+    }
+  },
+  {
+    "id": "zhou2021wuhuanlake",
+    "gbt7714": "ZHOU Y, GAO W, YANG C, et al. Exploratory analysis of the influence of landscape patterns on lake cooling effect in Wuhan, China[J]. Urban Climate, 2021, 39: 100969. DOI:10.1016/j.uclim.2021.100969.",
+    "doi": "10.1016/j.uclim.2021.100969",
+    "url": null,
+    "cite_tags": [
+      "mechanism_wind"
+    ],
+    "suggested_section": [
+      "2 低空物流气象机理与城市下垫面影响",
+      "5 武汉实证设计与结果"
+    ],
+    "verification": {
+      "method": "crossref_api",
+      "http_status": 200,
+      "checked_on": "2027-01-01"
+    }
+  },
+  {
+    "id": "stull1988blmet",
+    "gbt7714": "STULL R B. An Introduction to Boundary Layer Meteorology[M]. Dordrecht: Springer Netherlands, 1988. DOI:10.1007/978-94-009-3027-8.",
+    "doi": "10.1007/978-94-009-3027-8",
+    "url": null,
+    "cite_tags": [
+      "mechanism_wind",
+      "wind_shear"
+    ],
+    "suggested_section": [
+      "2 低空物流气象机理与城市下垫面影响",
+      "4 平台原生模型局限与气象扩展方法"
+    ],
+    "verification": {
+      "method": "crossref_api",
+      "http_status": 200,
+      "checked_on": "2027-01-01"
+    }
+  },
+  {
+    "id": "kikumoto2017profile",
+    "gbt7714": "KIKUMOTO H, OOKA R, SUGAWARA H, et al. Observational study of power-law approximation of wind profiles within an urban boundary layer for various wind conditions[J]. Journal of Wind Engineering and Industrial Aerodynamics, 2017, 164: 13-21. DOI:10.1016/j.jweia.2017.02.003.",
+    "doi": "10.1016/j.jweia.2017.02.003",
+    "url": null,
+    "cite_tags": [
+      "mechanism_wind",
+      "wind_shear"
+    ],
+    "suggested_section": [
+      "2 低空物流气象机理与城市下垫面影响",
+      "4 平台原生模型局限与气象扩展方法"
+    ],
+    "verification": {
+      "method": "crossref_api",
+      "http_status": 200,
+      "checked_on": "2027-01-01"
+    }
+  },
+  {
+    "id": "hjelmfelt1988microburst",
+    "gbt7714": "HJELMFELT M R. Structure and Life Cycle of Microburst Outflows Observed in Colorado[J]. Journal of Applied Meteorology, 1988, 27(8): 900-927. DOI:10.1175/1520-0450(1988)027<0900:salcom>2.0.co;2.",
+    "doi": "10.1175/1520-0450(1988)027<0900:salcom>2.0.co;2",
+    "url": null,
+    "cite_tags": [
+      "wind_shear",
+      "mechanism_wind"
+    ],
+    "suggested_section": [
+      "2 低空物流气象机理与城市下垫面影响",
+      "6 监测预报预警运行方案与场景可行性"
+    ],
+    "verification": {
+      "method": "crossref_api",
+      "http_status": 200,
+      "checked_on": "2027-01-01"
+    }
+  },
+  {
+    "id": "huang2024gale",
+    "gbt7714": "黄玥, 孙建华, 张元春, 等. 华北地区暖季雷暴大风对流系统的触发、组织类型及环境条件[J]. 中国科学: 地球科学, 2024, 54(9): 2929-2947. DOI:10.1360/sste-2024-0033.",
+    "doi": "10.1360/sste-2024-0033",
+    "url": null,
+    "cite_tags": [
+      "wind_shear",
+      "mechanism_wind"
+    ],
+    "suggested_section": [
+      "2 低空物流气象机理与城市下垫面影响",
+      "5 武汉实证设计与结果"
+    ],
+    "verification": {
+      "method": "crossref_api",
+      "http_status": 200,
+      "checked_on": "2027-01-01"
+    }
+  },
+  {
+    "id": "stensrud1996llj",
+    "gbt7714": "STENSRUD D J. Importance of Low-Level Jets to Climate: A Review[J]. Journal of Climate, 1996, 9(8): 1698-1711. DOI:10.1175/1520-0442(1996)009<1698:iolljt>2.0.co;2.",
+    "doi": "10.1175/1520-0442(1996)009<1698:iolljt>2.0.co;2",
+    "url": null,
+    "cite_tags": [
+      "wind_shear",
+      "mechanism_wind"
+    ],
+    "suggested_section": [
+      "2 低空物流气象机理与城市下垫面影响",
+      "3 观测与预报适用性及局限"
+    ],
+    "verification": {
+      "method": "crossref_api",
+      "http_status": 200,
+      "checked_on": "2027-01-01"
+    }
+  },
+  {
+    "id": "stolaroff2018energy",
+    "gbt7714": "STOLAROFF J K, SAMARAS C, O'NEILL E R, et al. Energy use and life cycle greenhouse gas emissions of drones for commercial package delivery[J]. Nature Communications, 2018, 9(1): 409. DOI:10.1038/s41467-017-02411-5.",
+    "doi": "10.1038/s41467-017-02411-5",
+    "url": null,
+    "cite_tags": [
+      "wind_triangle_energy"
+    ],
+    "suggested_section": [
+      "2 低空物流气象机理与城市下垫面影响",
+      "4 平台原生模型局限与气象扩展方法",
+      "5 武汉实证设计与结果"
+    ],
+    "verification": {
+      "method": "crossref_api",
+      "http_status": 200,
+      "checked_on": "2027-01-01"
+    }
+  },
+  {
+    "id": "jaguemont2016coldbat",
+    "gbt7714": "JAGUEMONT J, BOULON L, DUBÉ Y. A comprehensive review of lithium-ion batteries used in hybrid and electric vehicles at cold temperatures[J]. Applied Energy, 2016, 164: 99-114. DOI:10.1016/j.apenergy.2015.11.034.",
+    "doi": "10.1016/j.apenergy.2015.11.034",
+    "url": null,
+    "cite_tags": [
+      "wind_triangle_energy",
+      "icing_freezing_rain"
+    ],
+    "suggested_section": [
+      "2 低空物流气象机理与城市下垫面影响",
+      "4 平台原生模型局限与气象扩展方法"
+    ],
+    "verification": {
+      "method": "crossref_api",
+      "http_status": 200,
+      "checked_on": "2027-01-01"
+    }
+  },
+  {
+    "id": "an2024freezingrain",
+    "gbt7714": "安晶晶, 王东勇, 李慧敏, 等. 2024年2月我国两次大范围冻雨过程对比分析[J]. 暴雨灾害, 2024, 43(4): 419-430. DOI:10.12406/byzh.2024-083.",
+    "doi": "10.12406/byzh.2024-083",
+    "url": "http://www.byzh.org.cn/article/doi/10.12406/byzh.2024-083",
+    "cite_tags": [
+      "icing_freezing_rain"
+    ],
+    "suggested_section": [
+      "2 低空物流气象机理与城市下垫面影响",
+      "5 武汉实证设计与结果"
+    ],
+    "verification": {
+      "method": "http_head_or_get",
+      "http_status": 200,
+      "checked_on": "2027-01-01"
+    }
+  },
+  {
+    "id": "dong2024rainice",
+    "gbt7714": "董全, 陈博宇, 胡宁, 等. 2024年2月我国两次大范围雨雪冰冻天气对比[J]. 应用气象学报, 2024, 35(4): 385-399. DOI:10.11898/1001-7313.20240401.",
+    "doi": "10.11898/1001-7313.20240401",
+    "url": "https://qikan.camscma.cn/article/doi/10.11898/1001-7313.20240401",
+    "cite_tags": [
+      "icing_freezing_rain"
+    ],
+    "suggested_section": [
+      "2 低空物流气象机理与城市下垫面影响",
+      "5 武汉实证设计与结果"
+    ],
+    "verification": {
+      "method": "http_head_or_get",
+      "http_status": 200,
+      "checked_on": "2027-01-01"
+    }
+  },
+  {
+    "id": "suurnakki2027icing",
+    "gbt7714": "SUURNÄKKI P, TIIHONEN M. UAV icing: Transient icing response of small-scale UAV propeller configurations under a low-LWC icing condition[J]. Cold Regions Science and Technology, 2027, 254: 105176. DOI:10.1016/j.coldregions.2026.105176.",
+    "doi": "10.1016/j.coldregions.2026.105176",
+    "url": null,
+    "cite_tags": [
+      "icing_freezing_rain"
+    ],
+    "suggested_section": [
+      "2 低空物流气象机理与城市下垫面影响",
+      "4 平台原生模型局限与气象扩展方法"
+    ],
+    "verification": {
+      "method": "crossref_api",
+      "http_status": 200,
+      "checked_on": "2027-01-01"
+    }
+  },
+  {
+    "id": "cao2018icing",
+    "gbt7714": "CAO Y, TAN W, WU Z. Aircraft icing: An ongoing threat to aviation safety[J]. Aerospace Science and Technology, 2018, 75: 353-385. DOI:10.1016/j.ast.2017.12.028.",
+    "doi": "10.1016/j.ast.2017.12.028",
+    "url": null,
+    "cite_tags": [
+      "icing_freezing_rain"
+    ],
+    "suggested_section": [
+      "2 低空物流气象机理与城市下垫面影响",
+      "6 监测预报预警运行方案与场景可行性"
+    ],
+    "verification": {
+      "method": "crossref_api",
+      "http_status": 200,
+      "checked_on": "2027-01-01"
+    }
+  },
+  {
+    "id": "samad2025mitigation",
+    "gbt7714": "SAMAD A, DHULIPALLA A, HU H. Comparative Study of Various Strategies for Multirotor UAV Propeller Icing Mitigation[J]. AIAA Journal, 2025, 63(7): 2892-2907. DOI:10.2514/1.j064823.",
+    "doi": "10.2514/1.j064823",
+    "url": null,
+    "cite_tags": [
+      "icing_freezing_rain"
+    ],
+    "suggested_section": [
+      "2 低空物流气象机理与城市下垫面影响",
+      "6 监测预报预警运行方案与场景可行性"
+    ],
+    "verification": {
+      "method": "crossref_api",
+      "http_status": 200,
+      "checked_on": "2027-01-01"
+    }
+  },
+  {
+    "id": "pruppachercloudmicro",
+    "gbt7714": "PRUPPACHER H R, KLETT J D. Microphysics of Clouds and Precipitation[M]. Dordrecht: Springer Netherlands, 2010. DOI:10.1007/978-0-306-48100-0.",
+    "doi": "10.1007/978-0-306-48100-0",
+    "url": null,
+    "cite_tags": [
+      "icing_freezing_rain"
+    ],
+    "suggested_section": [
+      "2 低空物流气象机理与城市下垫面影响"
+    ],
+    "verification": {
+      "method": "crossref_api",
+      "http_status": 200,
+      "checked_on": "2027-01-01"
+    }
+  },
+  {
+    "id": "gultepe2007fog",
+    "gbt7714": "GULTEPE I, TARDIF R, MICHAELIDES S C, et al. Fog Research: A Review of Past Achievements and Future Perspectives[J]. Pure and Applied Geophysics, 2007, 164(6-7): 1121-1159. DOI:10.1007/s00024-007-0211-x.",
+    "doi": "10.1007/s00024-007-0211-x",
+    "url": null,
+    "cite_tags": [
+      "visibility_cloud",
+      "metar_era5_limits"
+    ],
+    "suggested_section": [
+      "2 低空物流气象机理与城市下垫面影响",
+      "3 观测与预报适用性及局限"
+    ],
+    "verification": {
+      "method": "crossref_api",
+      "http_status": 200,
+      "checked_on": "2027-01-01"
+    }
+  },
+  {
+    "id": "herzegh2015ceilvis",
+    "gbt7714": "HERZEGH P, WIENER G, BATEMAN R, et al. Data Fusion Enables Better Recognition of Ceiling and Visibility Hazards in Aviation[J]. Bulletin of the American Meteorological Society, 2015, 96(4): 526-532. DOI:10.1175/bams-d-13-00111.1.",
+    "doi": "10.1175/bams-d-13-00111.1",
+    "url": null,
+    "cite_tags": [
+      "visibility_cloud",
+      "metar_era5_limits"
+    ],
+    "suggested_section": [
+      "3 观测与预报适用性及局限",
+      "6 监测预报预警运行方案与场景可行性"
+    ],
+    "verification": {
+      "method": "crossref_api",
+      "http_status": 200,
+      "checked_on": "2027-01-01"
+    }
+  },
+  {
+    "id": "hersbach2020era5",
+    "gbt7714": "HERSBACH H, BELL B, BERRISFORD P, et al. The ERA5 global reanalysis[J]. Quarterly Journal of the Royal Meteorological Society, 2020, 146(730): 1999-2049. DOI:10.1002/qj.3803.",
+    "doi": "10.1002/qj.3803",
+    "url": null,
+    "cite_tags": [
+      "metar_era5_limits"
+    ],
+    "suggested_section": [
+      "3 观测与预报适用性及局限",
+      "4 平台原生模型局限与气象扩展方法",
+      "5 武汉实证设计与结果"
+    ],
+    "verification": {
+      "method": "crossref_api",
+      "http_status": 200,
+      "checked_on": "2027-01-01"
+    }
+  },
+  {
+    "id": "hu2023era5downscale",
+    "gbt7714": "HU W, SCHOLZ Y, YELIGETI M, et al. Downscaling ERA5 wind speed data: a machine learning approach considering topographic influences[J]. Environmental Research Letters, 2023, 18(9): 094007. DOI:10.1088/1748-9326/aceb0a.",
+    "doi": "10.1088/1748-9326/aceb0a",
+    "url": null,
+    "cite_tags": [
+      "metar_era5_limits"
+    ],
+    "suggested_section": [
+      "3 观测与预报适用性及局限",
+      "4 平台原生模型局限与气象扩展方法",
+      "5 武汉实证设计与结果"
+    ],
+    "verification": {
+      "method": "crossref_api",
+      "http_status": 200,
+      "checked_on": "2027-01-01"
+    }
+  },
+  {
+    "id": "noaa_isd",
+    "gbt7714": "NOAA National Centers for Environmental Information. Global Hourly—Integrated Surface Database (ISD)[DB/OL]. [2027-01-01]. https://www.ncei.noaa.gov/data/global-hourly/.",
+    "doi": null,
+    "url": "https://www.ncei.noaa.gov/data/global-hourly/",
+    "cite_tags": [
+      "metar_era5_limits"
+    ],
+    "suggested_section": [
+      "3 观测与预报适用性及局限",
+      "5 武汉实证设计与结果"
+    ],
+    "verification": {
+      "method": "http_head_or_get",
+      "http_status": 200,
+      "checked_on": "2027-01-01"
+    }
+  },
+  {
+    "id": "bauer2015nwp",
+    "gbt7714": "BAUER P, THORPE A, BRUNET G. The quiet revolution of numerical weather prediction[J]. Nature, 2015, 525(7567): 47-55. DOI:10.1038/nature14956.",
+    "doi": "10.1038/nature14956",
+    "url": null,
+    "cite_tags": [
+      "metar_era5_limits"
+    ],
+    "suggested_section": [
+      "3 观测与预报适用性及局限"
+    ],
+    "verification": {
+      "method": "crossref_api",
+      "http_status": 200,
+      "checked_on": "2027-01-01"
+    }
+  },
+  {
+    "id": "sathe2013lidar",
+    "gbt7714": "SATHE A, MANN J. A review of turbulence measurements using ground-based wind lidars[J]. Atmospheric Measurement Techniques, 2013, 6(11): 3147-3167. DOI:10.5194/amt-6-3147-2013.",
+    "doi": "10.5194/amt-6-3147-2013",
+    "url": null,
+    "cite_tags": [
+      "metar_era5_limits"
+    ],
+    "suggested_section": [
+      "3 观测与预报适用性及局限",
+      "6 监测预报预警运行方案与场景可行性"
+    ],
+    "verification": {
+      "method": "crossref_api",
+      "http_status": 200,
+      "checked_on": "2027-01-01"
+    }
+  },
+  {
+    "id": "wilson1998nowcast",
+    "gbt7714": "WILSON J W, CROOK N A, MUELLER C K, et al. Nowcasting Thunderstorms: A Status Report[J]. Bulletin of the American Meteorological Society, 1998, 79(10): 2079-2099. DOI:10.1175/1520-0477(1998)079<2079:ntasr>2.0.co;2.",
+    "doi": "10.1175/1520-0477(1998)079<2079:ntasr>2.0.co;2",
+    "url": null,
+    "cite_tags": [
+      "metar_era5_limits",
+      "wind_shear"
+    ],
+    "suggested_section": [
+      "3 观测与预报适用性及局限",
+      "6 监测预报预警运行方案与场景可行性"
+    ],
+    "verification": {
+      "method": "crossref_api",
+      "http_status": 200,
+      "checked_on": "2027-01-01"
+    }
+  },
+  {
+    "id": "wmo732aviation",
+    "gbt7714": "WORLD METEOROLOGICAL ORGANIZATION. Guide to services for aviation: WMO-No. 732 (2023 edition)[EB/OL]. [2027-01-01]. https://library.wmo.int/viewer/31726/.",
+    "doi": null,
+    "url": "https://library.wmo.int/viewer/31726/",
+    "cite_tags": [
+      "metar_era5_limits",
+      "wind_shear",
+      "regulation_manufacturer"
+    ],
+    "suggested_section": [
+      "3 观测与预报适用性及局限",
+      "5 武汉实证设计与结果",
+      "6 监测预报预警运行方案与场景可行性"
+    ],
+    "verification": {
+      "method": "http_head_or_get",
+      "http_status": 200,
+      "checked_on": "2027-01-01"
+    }
+  },
+  {
+    "id": "rockafellar2000cvar",
+    "gbt7714": "ROCKAFELLAR R T, URYASEV S. Optimization of conditional value-at-risk[J]. The Journal of Risk, 2000, 2(3): 21-41. DOI:10.21314/jor.2000.038.",
+    "doi": "10.21314/jor.2000.038",
+    "url": null,
+    "cite_tags": [
+      "cvar_siting"
+    ],
+    "suggested_section": [
+      "4 平台原生模型局限与气象扩展方法",
+      "5 武汉实证设计与结果"
+    ],
+    "verification": {
+      "method": "crossref_api",
+      "http_status": 200,
+      "checked_on": "2027-01-01"
+    }
+  },
+  {
+    "id": "cui2010reliableloc",
+    "gbt7714": "CUI T, OUYANG Y, SHEN Z J M. Reliable Facility Location Design Under the Risk of Disruptions[J]. Operations Research, 2010, 58(4): 998-1011. DOI:10.1287/opre.1090.0801.",
+    "doi": "10.1287/opre.1090.0801",
+    "url": null,
+    "cite_tags": [
+      "cvar_siting"
+    ],
+    "suggested_section": [
+      "4 平台原生模型局限与气象扩展方法"
+    ],
+    "verification": {
+      "method": "crossref_api",
+      "http_status": 200,
+      "checked_on": "2027-01-01"
+    }
+  },
+  {
+    "id": "church1974mclp",
+    "gbt7714": "CHURCH R, REVELLE C. The maximal covering location problem[J]. Papers of the Regional Science Association, 1974, 32(1): 101-118. DOI:10.1007/bf01942293.",
+    "doi": "10.1007/bf01942293",
+    "url": null,
+    "cite_tags": [
+      "cvar_siting"
+    ],
+    "suggested_section": [
+      "4 平台原生模型局限与气象扩展方法"
+    ],
+    "verification": {
+      "method": "crossref_api",
+      "http_status": 200,
+      "checked_on": "2027-01-01"
+    }
+  },
+  {
+    "id": "hakimi1964median",
+    "gbt7714": "HAKIMI S L. Optimum Locations of Switching Centers and the Absolute Centers and Medians of a Graph[J]. Operations Research, 1964, 12(3): 450-459. DOI:10.1287/opre.12.3.450.",
+    "doi": "10.1287/opre.12.3.450",
+    "url": null,
+    "cite_tags": [
+      "cvar_siting"
+    ],
+    "suggested_section": [
+      "4 平台原生模型局限与气象扩展方法"
+    ],
+    "verification": {
+      "method": "crossref_api",
+      "http_status": 200,
+      "checked_on": "2027-01-01"
+    }
+  },
+  {
+    "id": "snyder2006review",
+    "gbt7714": "SNYDER L V. Facility location under uncertainty: a review[J]. IIE Transactions, 2006, 38(7): 547-564. DOI:10.1080/07408170500216480.",
+    "doi": "10.1080/07408170500216480",
+    "url": null,
+    "cite_tags": [
+      "cvar_siting"
+    ],
+    "suggested_section": [
+      "4 平台原生模型局限与气象扩展方法"
+    ],
+    "verification": {
+      "method": "crossref_api",
+      "http_status": 200,
+      "checked_on": "2027-01-01"
+    }
+  },
+  {
+    "id": "snyder2005reliable",
+    "gbt7714": "SNYDER L V, DASKIN M S. Reliability Models for Facility Location: The Expected Failure Cost Case[J]. Transportation Science, 2005, 39(3): 400-416. DOI:10.1287/trsc.1040.0107.",
+    "doi": "10.1287/trsc.1040.0107",
+    "url": null,
+    "cite_tags": [
+      "cvar_siting"
+    ],
+    "suggested_section": [
+      "4 平台原生模型局限与气象扩展方法",
+      "6 监测预报预警运行方案与场景可行性"
+    ],
+    "verification": {
+      "method": "crossref_api",
+      "http_status": 200,
+      "checked_on": "2027-01-01"
+    }
+  },
+  {
+    "id": "cheng2024robustdrone",
+    "gbt7714": "CHENG C, ADULYASAK Y, ROUSSEAU L M. Robust Drone Delivery with Weather Information[J]. Manufacturing & Service Operations Management, 2024, 26(4): 1402-1421. DOI:10.1287/msom.2022.0339.",
+    "doi": "10.1287/msom.2022.0339",
+    "url": null,
+    "cite_tags": [
+      "robust_uav_sched",
+      "wind_triangle_energy"
+    ],
+    "suggested_section": [
+      "4 平台原生模型局限与气象扩展方法",
+      "6 监测预报预警运行方案与场景可行性"
+    ],
+    "verification": {
+      "method": "crossref_api",
+      "http_status": 200,
+      "checked_on": "2027-01-01"
+    }
+  },
+  {
+    "id": "gu2026winduav",
+    "gbt7714": "GU R, ZHAO Y, REN X. Integrating wind field analysis in UAV path planning: Enhancing safety and energy efficiency for urban logistics[J]. Chinese Journal of Aeronautics, 2026, 39(1): 103605. DOI:10.1016/j.cja.2025.103605.",
+    "doi": "10.1016/j.cja.2025.103605",
+    "url": null,
+    "cite_tags": [
+      "wind_triangle_energy",
+      "robust_uav_sched"
+    ],
+    "suggested_section": [
+      "2 低空物流气象机理与城市下垫面影响",
+      "4 平台原生模型局限与气象扩展方法"
+    ],
+    "verification": {
+      "method": "crossref_api",
+      "http_status": 200,
+      "checked_on": "2027-01-01"
+    }
+  },
+  {
+    "id": "veiga2025urbanwind",
+    "gbt7714": "VEIGA-PIÑEIRO G, ALDAO-PENSADO E, MARTÍN-ORTEGA E. Hybrid CFD-Deep Learning Approach for Urban Wind Flow Predictions and Risk-Aware UAV Path Planning[J]. Drones, 2025, 9(11): 791. DOI:10.3390/drones9110791.",
+    "doi": "10.3390/drones9110791",
+    "url": null,
+    "cite_tags": [
+      "mechanism_wind",
+      "robust_uav_sched"
+    ],
+    "suggested_section": [
+      "2 低空物流气象机理与城市下垫面影响",
+      "4 平台原生模型局限与气象扩展方法"
+    ],
+    "verification": {
+      "method": "crossref_api",
+      "http_status": 200,
+      "checked_on": "2027-01-01"
+    }
+  },
+  {
+    "id": "chrit2024nowcast",
+    "gbt7714": "CHRIT M, MAJDI M. Operational wind and turbulence nowcasting capability for advanced air mobility[J]. Neural Computing and Applications, 2024, 36(18): 10637-10654. DOI:10.1007/s00521-024-09614-0.",
+    "doi": "10.1007/s00521-024-09614-0",
+    "url": null,
+    "cite_tags": [
+      "wind_shear",
+      "metar_era5_limits"
+    ],
+    "suggested_section": [
+      "3 观测与预报适用性及局限",
+      "6 监测预报预警运行方案与场景可行性"
+    ],
+    "verification": {
+      "method": "crossref_api",
+      "http_status": 200,
+      "checked_on": "2027-01-01"
+    }
+  },
+  {
+    "id": "steiner2019uammet",
+    "gbt7714": "STEINER M. Urban Air Mobility: Opportunities for the Weather Community[J]. Bulletin of the American Meteorological Society, 2019, 100(11): 2131-2133. DOI:10.1175/bams-d-19-0148.1.",
+    "doi": "10.1175/bams-d-19-0148.1",
+    "url": null,
+    "cite_tags": [
+      "mechanism_wind",
+      "metar_era5_limits"
+    ],
+    "suggested_section": [
+      "1 引言",
+      "3 观测与预报适用性及局限"
+    ],
+    "verification": {
+      "method": "crossref_api",
+      "http_status": 200,
+      "checked_on": "2027-01-01"
+    }
+  },
+  {
+    "id": "straubinger2020uam",
+    "gbt7714": "STRAUBINGER A, ROTHFELD R, SHAMIYEH M, et al. An overview of current research and developments in urban air mobility - Setting the scene for UAM introduction[J]. Journal of Air Transport Management, 2020, 87: 101852. DOI:10.1016/j.jairtraman.2020.101852.",
+    "doi": "10.1016/j.jairtraman.2020.101852",
+    "url": null,
+    "cite_tags": [
+      "regulation_manufacturer"
+    ],
+    "suggested_section": [
+      "1 引言",
+      "6 监测预报预警运行方案与场景可行性"
+    ],
+    "verification": {
+      "method": "crossref_api",
+      "http_status": 200,
+      "checked_on": "2027-01-01"
+    }
+  },
+  {
+    "id": "glasserman1992crn",
+    "gbt7714": "GLASSERMAN P, YAO D D. Some Guidelines and Guarantees for Common Random Numbers[J]. Management Science, 1992, 38(6): 884-908. DOI:10.1287/mnsc.38.6.884.",
+    "doi": "10.1287/mnsc.38.6.884",
+    "url": null,
+    "cite_tags": [
+      "crn_simulation"
+    ],
+    "suggested_section": [
+      "4 平台原生模型局限与气象扩展方法",
+      "5 武汉实证设计与结果"
+    ],
+    "verification": {
+      "method": "crossref_api",
+      "http_status": 200,
+      "checked_on": "2027-01-01"
+    }
+  },
+  {
+    "id": "reg761",
+    "gbt7714": "国务院, 中央军事委员会. 无人驾驶航空器飞行管理暂行条例（国务院、中央军委令第761号）[EB/OL]. (2023-06-28)[2027-01-01]. https://www.gov.cn/zhengce/content/202306/content_6888799.htm.",
+    "doi": null,
+    "url": "https://www.gov.cn/zhengce/content/202306/content_6888799.htm",
+    "cite_tags": [
+      "regulation_manufacturer"
+    ],
+    "suggested_section": [
+      "1 引言",
+      "4 平台原生模型局限与气象扩展方法",
+      "6 监测预报预警运行方案与场景可行性"
+    ],
+    "verification": {
+      "method": "http_head_or_get",
+      "http_status": 200,
+      "checked_on": "2027-01-01"
+    }
+  },
+  {
+    "id": "ccar92",
+    "gbt7714": "交通运输部. 民用无人驾驶航空器运行安全管理规则（交通运输部令2024年第1号，CCAR-92）[EB/OL]. (2024-01-01)[2027-01-01]. https://xxgk.mot.gov.cn/2020/gz/202401/t20240103_3980656.html.",
+    "doi": null,
+    "url": "https://xxgk.mot.gov.cn/2020/gz/202401/t20240103_3980656.html",
+    "cite_tags": [
+      "regulation_manufacturer"
+    ],
+    "suggested_section": [
+      "1 引言",
+      "6 监测预报预警运行方案与场景可行性"
+    ],
+    "verification": {
+      "method": "http_head_or_get",
+      "http_status": 200,
+      "checked_on": "2027-01-01"
+    }
+  },
+  {
+    "id": "policy2024",
+    "gbt7714": "武汉市人民政府. 市人民政府关于印发武汉市支持低空经济高质量发展的若干措施的通知（武政规〔2024〕8号）[EB/OL]. (2024-06-07)[2027-01-01]. https://www.wuhan.gov.cn/zwgk/xxgk/zfwj/gfxwj/202406/t20240607_2413516.shtml.",
+    "doi": null,
+    "url": "https://www.wuhan.gov.cn/zwgk/xxgk/zfwj/gfxwj/202406/t20240607_2413516.shtml",
+    "cite_tags": [
+      "regulation_manufacturer"
+    ],
+    "suggested_section": [
+      "1 引言",
+      "6 监测预报预警运行方案与场景可行性"
+    ],
+    "verification": {
+      "method": "http_head_or_get",
+      "http_status": 200,
+      "checked_on": "2027-01-01"
+    }
+  },
+  {
+    "id": "tianhe_jk",
+    "gbt7714": "武汉市人民政府. 武汉天河机场净空和电磁环境保护管理办法（武政规〔2025〕2号）[EB/OL]. (2025-02-17)[2027-01-01]. https://www.wuhan.gov.cn/zwgk/xxgk/zfwj/gfxwj/202502/t20250217_2534518.shtml.",
+    "doi": null,
+    "url": "https://www.wuhan.gov.cn/zwgk/xxgk/zfwj/gfxwj/202502/t20250217_2534518.shtml",
+    "cite_tags": [
+      "regulation_manufacturer"
+    ],
+    "suggested_section": [
+      "4 平台原生模型局限与气象扩展方法",
+      "5 武汉实证设计与结果",
+      "6 监测预报预警运行方案与场景可行性"
+    ],
+    "verification": {
+      "method": "http_head_or_get",
+      "http_status": 200,
+      "checked_on": "2027-01-01"
+    }
+  },
+  {
+    "id": "wuhangov",
+    "gbt7714": "武汉市人民政府（来源：武汉年鉴）. 武汉市概况[EB/OL]. (2025-11-17)[2027-01-01]. https://www.wuhan.gov.cn/zjwh/whgk/202004/t20200414_999422.shtml.",
+    "doi": null,
+    "url": "https://www.wuhan.gov.cn/zjwh/whgk/202004/t20200414_999422.shtml",
+    "cite_tags": [
+      "mechanism_wind"
+    ],
+    "suggested_section": [
+      "5 武汉实证设计与结果"
+    ],
+    "verification": {
+      "method": "http_head_or_get",
+      "http_status": 200,
+      "checked_on": "2027-01-01"
+    }
+  },
+  {
+    "id": "gb50009",
+    "gbt7714": "中华人民共和国住房和城乡建设部. 建筑结构荷载规范: GB 50009—2012[S]. 北京: 中国建筑工业出版社, 2012.",
+    "doi": null,
+    "url": null,
+    "cite_tags": [
+      "mechanism_wind",
+      "regulation_manufacturer"
+    ],
+    "suggested_section": [
+      "2 低空物流气象机理与城市下垫面影响",
+      "4 平台原生模型局限与气象扩展方法"
+    ],
+    "verification": {
+      "method": "v1_previously_verified",
+      "http_status": null,
+      "checked_on": "2027-01-01"
+    }
+  },
+  {
+    "id": "gb_windscale",
+    "gbt7714": "国家质量监督检验检疫总局, 国家标准化管理委员会. 风力等级: GB/T 28591—2012[S]. 北京: 中国标准出版社, 2012.",
+    "doi": null,
+    "url": null,
+    "cite_tags": [
+      "regulation_manufacturer",
+      "wind_triangle_energy"
+    ],
+    "suggested_section": [
+      "2 低空物流气象机理与城市下垫面影响",
+      "4 平台原生模型局限与气象扩展方法",
+      "6 监测预报预警运行方案与场景可行性"
+    ],
+    "verification": {
+      "method": "v1_previously_verified",
+      "http_status": null,
+      "checked_on": "2027-01-01"
+    }
+  },
+  {
+    "id": "gb_vis_obs",
+    "gbt7714": "国家质量监督检验检疫总局, 国家标准化管理委员会. 地面气象观测规范 气象能见度: GB/T 35223—2017[S]. 北京: 中国标准出版社, 2017.",
+    "doi": null,
+    "url": null,
+    "cite_tags": [
+      "visibility_cloud",
+      "metar_era5_limits"
+    ],
+    "suggested_section": [
+      "3 观测与预报适用性及局限",
+      "6 监测预报预警运行方案与场景可行性"
+    ],
+    "verification": {
+      "method": "v1_previously_verified",
+      "http_status": null,
+      "checked_on": "2027-01-01"
+    }
+  },
+  {
+    "id": "dji_fc30",
+    "gbt7714": "深圳市大疆创新科技有限公司. DJI FlyCart 30 技术参数[EB/OL]. [2027-01-01]. https://www.dji.com/cn/flycart-30/specs.",
+    "doi": null,
+    "url": "https://www.dji.com/cn/flycart-30/specs",
+    "cite_tags": [
+      "regulation_manufacturer",
+      "wind_triangle_energy"
+    ],
+    "suggested_section": [
+      "2 低空物流气象机理与城市下垫面影响",
+      "4 平台原生模型局限与气象扩展方法",
+      "6 监测预报预警运行方案与场景可行性"
+    ],
+    "verification": {
+      "method": "http_head_or_get",
+      "http_status": 200,
+      "checked_on": "2027-01-01"
+    }
+  },
+  {
+    "id": "dji_fc30_safety",
+    "gbt7714": "深圳市大疆创新科技有限公司. DJI FlyCart 30 免责声明和安全操作指引[EB/OL]. [2027-01-01]. https://dl.djicdn.com/downloads/DJI_FlyCart_30/20250709/DJI_FlyCart_30_Disclaimer_and_Safety_Guidelines_0709.pdf.",
+    "doi": null,
+    "url": "https://dl.djicdn.com/downloads/DJI_FlyCart_30/20250709/DJI_FlyCart_30_Disclaimer_and_Safety_Guidelines_0709.pdf",
+    "cite_tags": [
+      "regulation_manufacturer",
+      "wind_triangle_energy",
+      "visibility_cloud"
+    ],
+    "suggested_section": [
+      "2 低空物流气象机理与城市下垫面影响",
+      "4 平台原生模型局限与气象扩展方法",
+      "6 监测预报预警运行方案与场景可行性"
+    ],
+    "verification": {
+      "method": "http_head_or_get",
+      "http_status": 200,
+      "checked_on": "2027-01-01"
+    }
+  }
+]

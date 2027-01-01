@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.DS_Store
+
+# Local runtime caches and downloaded raw files (not tracked in git)
+met_data/
+results/
+geo_work/
+raw_downloads/
+route_libraries/
+work/

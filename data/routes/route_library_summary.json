@@ -1,0 +1,40 @@
+{
+  "main": {
+    "case_name": "武昌滨江—沙湖片区",
+    "candidates_n": 50,
+    "receivers_n": 300,
+    "demand_cells_total": 635,
+    "demand_cells_matched_receiver": 494,
+    "matched_demand_weight_frac": 0.98017,
+    "bbox_metric": [
+      -479.7243574734285,
+      -2771.540895320456,
+      2398.621822938379,
+      554.5777663626715
+    ],
+    "proj4": "+proj=tmerc +lat_0=30.58 +lon_0=114.3 +datum=WGS84 +units=m +no_defs",
+    "route_pairs_total": 15000,
+    "empty_route_pairs": 650,
+    "mean_route_options_per_pair": 2.7227,
+    "route_precompute_wall_s": 458.77
+  },
+  "validation": {
+    "case_name": "东湖—光谷核心片区",
+    "candidates_n": 50,
+    "receivers_n": 451,
+    "demand_cells_total": 833,
+    "demand_cells_matched_receiver": 625,
+    "matched_demand_weight_frac": 0.9698,
+    "bbox_metric": [
+      7484.851698564757,
+      -7757.73010931047,
+      10366.82639613156,
+      -4429.514085335367
+    ],
+    "proj4": "+proj=tmerc +lat_0=30.58 +lon_0=114.3 +datum=WGS84 +units=m +no_defs",
+    "route_pairs_total": 22550,
+    "empty_route_pairs": 1774,
+    "mean_route_options_per_pair": 2.5286,
+    "route_precompute_wall_s": 741.74
+  }
+}

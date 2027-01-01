@@ -1,0 +1,219 @@
+{
+  "windows": [
+    {
+      "label": "freeze_episode",
+      "time_bj": "2024-02-03 10:00:00",
+      "n_tasks": 166,
+      "snapshot_u10_ms": 5.3,
+      "snapshot_vg_platform_ms": 9.7,
+      "native_weather_ok_global": true,
+      "max_wind_spec_ms": 12.0,
+      "window_u120_max_ms": 7.45,
+      "window_u120_mean_ms": 6.63,
+      "window_fzra_hours": 0,
+      "window_vis_min_m": 2500.0,
+      "native_frozen_run_metrics": {
+        "released": 166,
+        "delivered": 158,
+        "on_time": 158,
+        "rejected": 8,
+        "unfinished": 0,
+        "completion_rate": 0.9518072289156626,
+        "on_time_rate": 0.9518072289156626,
+        "mean_delivery_s": 355.25802402528564,
+        "p90_delivery_s": 400.18792489201905
+      },
+      "native_frozen_reasons": {
+        "NO_PATH": 8
+      },
+      "dynamic_S1_realwind_metrics": {
+        "delivered": 158,
+        "on_time": 158,
+        "rejected": 8,
+        "completion_rate": 0.9518072289156626,
+        "mean_delivery_s": 333.6489810018314
+      },
+      "dynamic_S1_realwind_red_frac": 0.357425,
+      "dynamic_S3_realwind_metrics": {
+        "delivered": 1,
+        "on_time": 0,
+        "rejected": 165,
+        "completion_rate": 0.006024096385542169,
+        "mean_delivery_s": 7516.148126116321
+      },
+      "dynamic_S3_realwind_or_red_frac": 0.0
+    },
+    {
+      "label": "high_alt_wind",
+      "time_bj": "2024-07-05 21:00:00",
+      "n_tasks": 94,
+      "snapshot_u10_ms": 4.84,
+      "snapshot_vg_platform_ms": 10.16,
+      "native_weather_ok_global": true,
+      "max_wind_spec_ms": 12.0,
+      "window_u120_max_ms": 10.05,
+      "window_u120_mean_ms": 9.64,
+      "window_fzra_hours": 0,
+      "window_vis_min_m": 10000.0,
+      "native_frozen_run_metrics": {
+        "released": 94,
+        "delivered": 88,
+        "on_time": 88,
+        "rejected": 6,
+        "unfinished": 0,
+        "completion_rate": 0.9361702127659575,
+        "on_time_rate": 0.9361702127659575,
+        "mean_delivery_s": 333.85272751799243,
+        "p90_delivery_s": 397.2135446949769
+      },
+      "native_frozen_reasons": {
+        "NO_PATH": 6
+      },
+      "dynamic_S1_realwind_metrics": {
+        "delivered": 88,
+        "on_time": 88,
+        "rejected": 6,
+        "completion_rate": 0.9361702127659575,
+        "mean_delivery_s": 342.9213255192792
+      },
+      "dynamic_S1_realwind_red_frac": 0.857965,
+      "dynamic_S3_realwind_metrics": {
+        "delivered": 0,
+        "on_time": 0,
+        "rejected": 94,
+        "completion_rate": 0.0,
+        "mean_delivery_s": null
+      },
+      "dynamic_S3_realwind_or_red_frac": 0.0
+    },
+    {
+      "label": "normal_spring",
+      "time_bj": "2024-04-10 00:00:00",
+      "n_tasks": 73,
+      "snapshot_u10_ms": 2.6,
+      "snapshot_vg_platform_ms": 12.4,
+      "native_weather_ok_global": true,
+      "max_wind_spec_ms": 12.0,
+      "window_u120_max_ms": 6.55,
+      "window_u120_mean_ms": 5.71,
+      "window_fzra_hours": 0,
+      "window_vis_min_m": 10000.0,
+      "native_frozen_run_metrics": {
+        "released": 73,
+        "delivered": 70,
+        "on_time": 70,
+        "rejected": 3,
+        "unfinished": 0,
+        "completion_rate": 0.958904109589041,
+        "on_time_rate": 0.958904109589041,
+        "mean_delivery_s": 327.64311164725797,
+        "p90_delivery_s": 359.31984902501983
+      },
+      "native_frozen_reasons": {
+        "NO_PATH": 3
+      },
+      "dynamic_S1_realwind_metrics": {
+        "delivered": 70,
+        "on_time": 70,
+        "rejected": 3,
+        "completion_rate": 0.958904109589041,
+        "mean_delivery_s": 322.8387907600157
+      },
+      "dynamic_S1_realwind_red_frac": 0.0,
+      "dynamic_S3_realwind_metrics": {
+        "delivered": 52,
+        "on_time": 37,
+        "rejected": 21,
+        "completion_rate": 0.7123287671232876,
+        "mean_delivery_s": 2180.9160296320847
+      },
+      "dynamic_S3_realwind_or_red_frac": 0.0
+    }
+  ],
+  "typeerror_check": "SimulationService.simulate() got an unexpected keyword argument 'weather'",
+  "source_anchors": [
+    {
+      "file": "platform_src/src/lowair/routing/time_model.py",
+      "lines": "19-29",
+      "code": [
+        "def ground_speed_mps(aircraft: AircraftConfig, weather: WeatherSnapshot) -> float:",
+        "    \"\"\"保守地速（米/秒）。\"\"\"",
+        "    return float(aircraft.cruise_speed_mps) - float(weather.wind_speed_mps)",
+        "",
+        "",
+        "def weather_feasible(aircraft: AircraftConfig, weather: WeatherSnapshot) -> bool:",
+        "    \"\"\"地速必须为正，且风速不超过机型阈值。\"\"\"",
+        "    speed = ground_speed_mps(aircraft, weather)",
+        "    if speed <= 0.0:",
+        "        return False",
+        "    return float(weather.wind_speed_mps) <= float(aircraft.max_wind_mps)"
+      ]
+    },
+    {
+      "file": "platform_src/src/lowair/normalize/weather.py",
+      "lines": "84-96",
+      "code": [
+        "    wind_value = max(wind)",
+        "    precipitation_value = float(sum(precipitation))",
+        "    temperature_value = float(sum(temperature) / len(temperature))",
+        "",
+        "    snapshot = WeatherSnapshot(",
+        "        source=SOURCE_NAME,",
+        "        model=raw.model,",
+        "        grid_lat=raw.grid_lat,",
+        "        grid_lon=raw.grid_lon,",
+        "        start_utc=start_utc,",
+        "        end_utc=end_utc,",
+        "        wind_speed_mps=float(wind_value),",
+        "        precipitation_mm=precipitation_value,"
+      ]
+    },
+    {
+      "file": "platform_src/src/lowair/routing/service.py",
+      "lines": "572-576",
+      "code": [
+        "",
+        "        reasons: list[ErrorCode] = []",
+        "        if not context.weather_ok:",
+        "            reasons.append(ErrorCode.WEATHER_LIMIT)",
+        "        if not context.payload_ok:"
+      ]
+    },
+    {
+      "file": "platform_src/src/lowair/simulation/engine.py",
+      "lines": "444-447",
+      "code": [
+        "                    ErrorCode.VALIDATION_ERROR, f\"task {rec.task_id} has negative release_s\"",
+        "                )",
+        "            rec.reject_reason = self._resolve(rec)",
+        ""
+      ]
+    },
+    {
+      "file": "platform_src/src/lowair/simulation/engine.py",
+      "lines": "647-650",
+      "code": [
+        "        rec.loading_s = float(self.aircraft.loading_s)",
+        "        rec.outbound_s = float(outbound.flight_s)",
+        "        rec.return_s = float(inbound.flight_s)",
+        "        rec.handover_s = float(self.aircraft.handover_s)"
+      ]
+    },
+    {
+      "file": "platform_src/src/lowair/simulation/service.py",
+      "lines": "47-56",
+      "code": [
+        "    def simulate(",
+        "        self,",
+        "        scenario_id: str,",
+        "        solution: Solution,",
+        "        network: NetworkResult,",
+        "        task_set: TaskSet,",
+        "        config: SimulationConfig,",
+        "        aircraft_config: AircraftConfig,",
+        "    ) -> SimulationResult:",
+        "        return engine.run_simulation("
+      ]
+    }
+  ]
+}

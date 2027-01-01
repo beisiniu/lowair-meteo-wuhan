@@ -1,0 +1,14 @@
+# Core third-party packages imported by met_ext and the included data/location pipelines.
+# Wide lower bounds only; verified with Python 3.14 environment in the study.
+numpy>=1.26
+pandas>=2.2
+scipy>=1.11
+scikit-learn>=1.3
+shapely>=2.0
+pyproj>=3.6
+requests>=2.31
+matplotlib>=3.7
+
+# Used by the external course base platform lowair (SimPy engine & pydantic schemas); not bundled here.
+simpy>=4.0
+pydantic>=2.0

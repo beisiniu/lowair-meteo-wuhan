@@ -1,0 +1,200 @@
+{
+  "period": "2016-01-01 00:00 to 2025-12-31 23:00 BJT (verify timezone separately)",
+  "n_hours": 87672,
+  "u10": {
+    "mean": 2.815,
+    "p50": 2.5,
+    "p90": 4.87,
+    "p99": 7.53,
+    "max": 11.56
+  },
+  "u80": {
+    "mean": 4.367,
+    "p50": 4.11,
+    "p90": 7.4,
+    "p99": 10.613,
+    "max": 16.06
+  },
+  "u120": {
+    "mean": 4.573,
+    "p50": 4.3,
+    "p90": 7.75,
+    "p99": 11.12,
+    "max": 16.82
+  },
+  "gust10": {
+    "mean": 5.251,
+    "p50": 4.7,
+    "p90": 8.8,
+    "p99": 13.1,
+    "max": 20.2
+  },
+  "u10_hours_ge_12": 0,
+  "u10_hours_gt_10": 63,
+  "u10_hours_ge_8": 575,
+  "u120_hours_ge_8": 7598,
+  "u120_hours_ge_10": 1999,
+  "u120_hours_ge_12": 489,
+  "gust10_hours_ge_12": 1684,
+  "ratio_u120_gt_8_when_u10_lt_8_hours": 7023,
+  "ratio_u120_ge8_u10_lt6_frac_of_u120ge8": 0.5216,
+  "vertical_profile": {
+    "day_10_18": {
+      "u10": {
+        "mean": 3.068,
+        "p50": 2.8,
+        "p90": 5.36,
+        "p99": 7.928,
+        "max": 11.56
+      },
+      "u80": {
+        "mean": 3.982,
+        "p50": 3.57,
+        "p90": 7.19,
+        "p99": 10.858,
+        "max": 15.9
+      },
+      "u120": {
+        "mean": 4.17,
+        "p50": 3.74,
+        "p90": 7.53,
+        "p99": 11.368,
+        "max": 16.65
+      },
+      "u120_div_u10_median": 1.287,
+      "u120_minus_u10_median_ms": 0.87
+    },
+    "night_20_06": {
+      "u10": {
+        "mean": 2.704,
+        "p50": 2.42,
+        "p90": 4.52,
+        "p99": 7.24,
+        "max": 11.11
+      },
+      "u80": {
+        "mean": 4.788,
+        "p50": 4.68,
+        "p90": 7.65,
+        "p99": 10.55,
+        "max": 15.93
+      },
+      "u120": {
+        "mean": 5.014,
+        "p50": 4.9,
+        "p90": 8.01,
+        "p99": 11.05,
+        "max": 16.68
+      },
+      "u120_div_u10_median": 1.895,
+      "u120_minus_u10_median_ms": 2.42
+    }
+  },
+  "era5_shear": {
+    "s_hi_p50": 0.00475,
+    "s_hi_p95": 0.01,
+    "s_hi_p99": 0.0125,
+    "s_hi_max": 0.019,
+    "s_lo_p50": 0.02093,
+    "s_lo_p95": 0.05099
+  },
+  "subfactor_orange_red_table": [
+    {
+      "factor": "持续风(120m巡航)",
+      "train_orange_red_pct": 8.16,
+      "train_red_pct": 2.17,
+      "test2024_orange_red_pct": 11.84,
+      "test2024_red_pct": 2.86
+    },
+    {
+      "factor": "地面持续风(起降)",
+      "train_orange_red_pct": 3.84,
+      "train_red_pct": 0.6,
+      "test2024_orange_red_pct": 5.66,
+      "test2024_red_pct": 0.84
+    },
+    {
+      "factor": "地面阵风(起降)",
+      "train_orange_red_pct": 4.33,
+      "train_red_pct": 1.03,
+      "test2024_orange_red_pct": 5.59,
+      "test2024_red_pct": 1.32
+    },
+    {
+      "factor": "能见度不足",
+      "train_orange_red_pct": 1.82,
+      "train_red_pct": 0.33,
+      "test2024_orange_red_pct": 3.71,
+      "test2024_red_pct": 0.1
+    },
+    {
+      "factor": "侧风(120m航线方位平均)",
+      "train_orange_red_pct": 1.92,
+      "train_red_pct": 0.0,
+      "test2024_orange_red_pct": 2.46,
+      "test2024_red_pct": 0.0
+    },
+    {
+      "factor": "低温与积冰/冻雨相态",
+      "train_orange_red_pct": 0.24,
+      "train_red_pct": 0.01,
+      "test2024_orange_red_pct": 1.21,
+      "test2024_red_pct": 0.19
+    },
+    {
+      "factor": "地面侧风(起降)",
+      "train_orange_red_pct": 0.44,
+      "train_red_pct": 0.0,
+      "test2024_orange_red_pct": 0.74,
+      "test2024_red_pct": 0.0
+    },
+    {
+      "factor": "降水强度",
+      "train_orange_red_pct": 0.37,
+      "train_red_pct": 0.06,
+      "test2024_orange_red_pct": 0.55,
+      "test2024_red_pct": 0.1
+    },
+    {
+      "factor": "雷暴(METAR TS)",
+      "train_orange_red_pct": 0.68,
+      "train_red_pct": 0.68,
+      "test2024_orange_red_pct": 0.41,
+      "test2024_red_pct": 0.41
+    },
+    {
+      "factor": "温度极端",
+      "train_orange_red_pct": 0.04,
+      "train_red_pct": 0.0,
+      "test2024_orange_red_pct": 0.08,
+      "test2024_red_pct": 0.0
+    },
+    {
+      "factor": "低云云底裕度",
+      "train_orange_red_pct": 0.1,
+      "train_red_pct": 0.07,
+      "test2024_orange_red_pct": 0.0,
+      "test2024_red_pct": 0.0
+    }
+  ],
+  "FZ1_2024": {
+    "start": "2024-02-01 00:00",
+    "end_exclusive": "2024-02-08 00:00",
+    "fzra_hours": 11,
+    "fzdz_hours": 0,
+    "pl_hours": 14,
+    "min_vis_m": 600.0,
+    "min_t_c": -4.0,
+    "max_u120": 10.97
+  },
+  "FZ2_2024": {
+    "start": "2024-02-18 00:00",
+    "end_exclusive": "2024-02-25 00:00",
+    "fzra_hours": 6,
+    "fzdz_hours": 0,
+    "pl_hours": 33,
+    "min_vis_m": 3000.0,
+    "min_t_c": -4.0,
+    "max_u120": 12.6
+  }
+}
